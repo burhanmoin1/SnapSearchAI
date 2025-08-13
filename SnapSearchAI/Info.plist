@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>SnapSearch AI needs camera access to capture screenshots for OCR and AI analysis.</string>
+	<key>NSScreenCaptureDescription</key>
+	<string>SnapSearch AI needs screen recording permission to capture screenshots for text extraction and AI-powered research.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>SnapSearch AI may need to access your desktop to save or load screenshot files.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>SnapSearch AI may need to access your documents folder to save or load files.</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>12.0</string>
+	<key>CFBundleDisplayName</key>
+	<string>SnapSearch AI</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.snapsearch.ai</string>
+	<key>CFBundleVersion</key>
+	<string>1.0</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+</dict>
+</plist>
